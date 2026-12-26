@@ -1,9 +1,10 @@
 # DCIT 201 – PHP OOP Assignment 2
 
 **Student Name:** Christabel Naa Dedei Tagoe  
-**Student ID:** 22469764  
-**Course:** DCIT 201  
-**Assignment:** Object-Oriented Programming in PHP
+**Student ID:** 22469764
+
+## Repository link
+Repository link: https://github.com/chrstbltagoe-ctrl/dcit201-assignment2-php-22469764
 
 ## Introduction
 
